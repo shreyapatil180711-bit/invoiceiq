@@ -1,0 +1,20 @@
+[project]
+name = "invoiceiq"
+version = "1.0.0"
+description = "Structured-output LLM agent: Pydantic-enforced JSON schemas, validated tool calls, retry on parse errors, and structured failure logging."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008"]  # FastAPI's Depends()/File() defaults are idiomatic

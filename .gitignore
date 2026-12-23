@@ -1,0 +1,20 @@
+# Virtual environment
+.venv/
+
+# Secrets: never commit API keys
+.env
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Runtime output
+logs/
+
+# Local assistant/editor files
+.claude/
+CLAUDE.md
+.vscode/
